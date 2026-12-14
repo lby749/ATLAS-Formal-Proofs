@@ -1,0 +1,2242 @@
+{
+  "lean": "4.35.0",
+  "checked": 244,
+  "modules": [
+    {
+      "file": "FormalProofs/Common.lean",
+      "sha256": "d543871c05b37710249f8b15ea0c09c2c3a882833e6e11291ea8615e00015437",
+      "declarations": [
+        {
+          "name": "FormalProofs.OF.mul_pos",
+          "line": 43,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.mul_nonneg",
+          "line": 47,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.sq_nonneg",
+          "line": 57,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.sq_pos",
+          "line": 64,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.mul_le_mul_of_nonneg_left",
+          "line": 71,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.mul_le_mul_of_nonneg_right",
+          "line": 75,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.mul_lt_mul_of_pos_left",
+          "line": 79,
+          "axioms": []
+        },
+        {
+          "name": "FormalProofs.OF.mul_lt_mul_of_pos_right",
+          "line": 82,
+          "axioms": []
+        },
+        {
+          "name": "FormalProofs.OF.inv_pos",
+          "line": 85,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.div_pos",
+          "line": 92,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.div_nonneg",
+          "line": 97,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.div_le_div_of_pos_right",
+          "line": 103,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.div_lt_div_of_pos_right",
+          "line": 110,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.le_div_iff",
+          "line": 116,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.div_le_iff",
+          "line": 127,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.div_lt_iff",
+          "line": 138,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.lt_div_iff",
+          "line": 149,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.div_le_div_of_pos_left",
+          "line": 160,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.div_lt_div_of_pos_left",
+          "line": 170,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.abs_nonneg",
+          "line": 184,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.le_abs",
+          "line": 187,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.neg_le_abs",
+          "line": 190,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.abs_of_nonneg",
+          "line": 193,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.abs_of_neg",
+          "line": 196,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.abs_neg",
+          "line": 201,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.abs_sq",
+          "line": 204,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.abs_add_le",
+          "line": 207,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.abs_mul",
+          "line": 210,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.abs_pos",
+          "line": 232,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.abs_le_of_sq_le",
+          "line": 235,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.pow_nonneg",
+          "line": 247,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.pow_pos",
+          "line": 256,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.pow_le_one",
+          "line": 265,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.natCast_nonneg",
+          "line": 275,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.natCast_pos",
+          "line": 287,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finSum_zero",
+          "line": 302,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finSum_eq_of_eq",
+          "line": 307,
+          "axioms": [
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finSum_add",
+          "line": 311,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finSum_sub",
+          "line": 317,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finSum_mul_left",
+          "line": 323,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finSum_mul_right",
+          "line": 329,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finSum_const",
+          "line": 335,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finSum_le",
+          "line": 350,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finSum_nonneg",
+          "line": 359,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.single_le_finSum",
+          "line": 364,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finSum_swap",
+          "line": 378,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finProd_const",
+          "line": 392,
+          "axioms": []
+        },
+        {
+          "name": "FormalProofs.OF.finProd_nonneg",
+          "line": 402,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.finProd_le",
+          "line": 408,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.dot_comm",
+          "line": 427,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.dot_add_left",
+          "line": 430,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.dot_add_right",
+          "line": 434,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.dot_scale_left",
+          "line": 438,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.dot_scale_right",
+          "line": 442,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.normSq_nonneg",
+          "line": 446,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.normSq_add",
+          "line": 449,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.normSq_scale",
+          "line": 455,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.normSq_eq_zero_iff",
+          "line": 459,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.cauchy_schwarz",
+          "line": 485,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.matTrace_mul_comm",
+          "line": 537,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.matMul_assoc",
+          "line": 545,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.froSq_eq_trace_mul_trans",
+          "line": 558,
+          "axioms": []
+        },
+        {
+          "name": "FormalProofs.OF.matDot_eq_trace_mul_trans",
+          "line": 561,
+          "axioms": []
+        },
+        {
+          "name": "FormalProofs.OF.froSq_nonneg",
+          "line": 564,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.froSq_add",
+          "line": 567,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.OF.chebyshev_sum_ineq",
+          "line": 580,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.RealExp.exp_mul_exp_neg",
+          "line": 637,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.RealExp.exp_ne_zero",
+          "line": 643,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.RealExp.exp_pos",
+          "line": 648,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.RealExp.exp_neg_eq_inv",
+          "line": 654,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.RealExp.exp_mono",
+          "line": 659,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.RealExp.one_sub_le_exp_neg",
+          "line": 669,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.RealExp.prod_one_sub_le_exp_neg_sum",
+          "line": 675,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/Control.lean",
+      "sha256": "ca443b30522f322abbbd6fa7280523067e9075f46f664daecac4fbdd5e6a4be8",
+      "declarations": [
+        {
+          "name": "Control.dot_combination",
+          "line": 15,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.select_one",
+          "line": 34,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.filter_component",
+          "line": 62,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.filter_fixes",
+          "line": 76,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.protected_readout",
+          "line": 85,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.repeated_protection",
+          "line": 98,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.bilateral_projection",
+          "line": 108,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.delivered_dose",
+          "line": 123,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.directional_contribution",
+          "line": 145,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.abs_sum",
+          "line": 154,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.combined_contribution",
+          "line": 164,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.opposing_contributions",
+          "line": 182,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.participation",
+          "line": 189,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.readout_identity",
+          "line": 262,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.ball_minimum",
+          "line": 267,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.bounded_drift_iff",
+          "line": 298,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.deadzone_write",
+          "line": 313,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "Control.cancellation_identity",
+          "line": 325,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/Extensions.lean",
+      "sha256": "e060fbf35ebc0726e28f49e528fe6ea65c0362aa11abb2cc469f75bd603ba3a0",
+      "declarations": [
+        {
+          "name": "FormalProofs.Paper5.compatible_gram_minimizer",
+          "line": 9,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.angle_product",
+          "line": 116,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.endpoint_deficit",
+          "line": 199,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.endpoint_bound",
+          "line": 203,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.endpoint_attained",
+          "line": 209,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.energy_share",
+          "line": 225,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.nearest_grid",
+          "line": 237,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/Identification.lean",
+      "sha256": "710abe08f6871487cbd04ab6b7259e61f0d2ac7b034bbcd567058355dd6cb6c7",
+      "declarations": [
+        {
+          "name": "FormalProofs.Identification.triple_needs_two_colors",
+          "line": 10,
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Identification.stateful_order_counterexample",
+          "line": 39,
+          "axioms": []
+        },
+        {
+          "name": "FormalProofs.Identification.coupled_observations_counterexample",
+          "line": 53,
+          "axioms": []
+        },
+        {
+          "name": "FormalProofs.Identification.positive_epsilon_scale_counterexample",
+          "line": 61,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Identification.inactive_positive_row",
+          "line": 69,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Identification.noisy_diagonal_arithmetic",
+          "line": 79,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/Mapping.lean",
+      "sha256": "8ca0673ad601b0e6dd4771b5c7eecbff972139188f033c057e05faabab55c815",
+      "declarations": [
+        {
+          "name": "FormalProofs.Mapping.coverage_identity",
+          "line": 13,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Mapping.deterministic_ancestry",
+          "line": 32,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Mapping.chain_rule",
+          "line": 77,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Mapping.entropy_difference",
+          "line": 90,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Mapping.cost_boundary",
+          "line": 110,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Mapping.cost_example",
+          "line": 118,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Mapping.delivered_dose",
+          "line": 130,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/Paper1_PullbackAndGating.lean",
+      "sha256": "9aba3aae18e655e5bc956a146ae31a1918df5975a99a4d4e711977bff39f18fa",
+      "declarations": [
+        {
+          "name": "FormalProofs.Paper1.mul_le_abs_mul_bound",
+          "line": 19,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.signVertex_eq_abs_mul",
+          "line": 26,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1a_box_optimality",
+          "line": 30,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.mul_boxClip_eq",
+          "line": 53,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1a_clipped_monotonicity_and_saturation",
+          "line": 80,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1b_nullspace_fraction",
+          "line": 120,
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1c_exact_pythagoras",
+          "line": 128,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1c_pollution_mono",
+          "line": 184,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1c_jensen_concavity_upper_bound",
+          "line": 189,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1c_gram_floor",
+          "line": 225,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1d_two_axis_gate_zero_collateral",
+          "line": 266,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1e_preband_causal_order",
+          "line": 308,
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1f_mhc4_quorum_amplification",
+          "line": 316,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1f_mhc4_equal_sync_attainment",
+          "line": 366,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1a_v11_unique_vertex_on_active_support",
+          "line": 393,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1a_v11_counterexamples_tie_zero_and_topk_p",
+          "line": 444,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1c_v11_two_sided_variance_bound",
+          "line": 456,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1c_v11_counterexample_energy_vs_pollution",
+          "line": 543,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper1.thm1f_v11_mhc4_weighted_cs_and_anisotropic_counterexample",
+          "line": 555,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/Paper2_SingularNorm.lean",
+      "sha256": "05acdd530a17df847e3938adb4b1604823dfadc9dafc552c76e52a697de3f3e0",
+      "declarations": [
+        {
+          "name": "FormalProofs.Paper2.projPerp_normSq",
+          "line": 15,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.projPerp_add_self_neg",
+          "line": 27,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.normSq_sandwich",
+          "line": 39,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.thm2a_rmsnorm_radial_singularity",
+          "line": 58,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.thm2b_rmsnorm_tangential_duality",
+          "line": 89,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.angDenom_eq_sum_sq",
+          "line": 166,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.thm2c_angular_boundary_layer",
+          "line": 170,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.thm2c_clamped_interval_optimum",
+          "line": 195,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.thm2d_equiangular_reparam",
+          "line": 221,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.thm2e_ulp_precision_floor",
+          "line": 316,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.thm2f_swiglu_quadrant_cancellation",
+          "line": 336,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.thm2a_v11_unified_piecewise_duality_bound",
+          "line": 368,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.thm2b_v11_eps_rmsnorm_regularized_and_rho_counterexample",
+          "line": 488,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.thm2f_v11_swiglu_signed_total_and_nonadditive_amplification",
+          "line": 558,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper2.thm2g_v11_cross_modal_rotation_nonequivalence",
+          "line": 581,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/Paper3_StateMixer.lean",
+      "sha256": "50ed19e15f8b62d72d317e0457b88082bdcdce86843cb760d24fa89ef84f97e2",
+      "declarations": [
+        {
+          "name": "FormalProofs.Paper3.thm3a_dc_gain_closed_form",
+          "line": 17,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper3.thm3a_dc_gain_strict_upper",
+          "line": 32,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper3.thm3b_sign_asymmetry_ratio",
+          "line": 46,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper3.thm3c_alternating_quadratic_noncancellation",
+          "line": 64,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper3.thm3d_zero_tail_geometric_decay",
+          "line": 78,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper3.thm3e_non_termination_dichotomy",
+          "line": 133,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper3.thm3f_v11_alternating_state_periodic_orbit",
+          "line": 174,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper3.thm3g_v11_jensen_and_nonlinear_basin_counterexamples",
+          "line": 220,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/Paper4_CastAndPsychometrics.lean",
+      "sha256": "280aa4d818042aef652a69041670d37f0e69f9c5da3ba6f31446696819573886",
+      "declarations": [
+        {
+          "name": "FormalProofs.Paper4.thm4a_cast_iff",
+          "line": 22,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper4.thm4b_abba_psychometric_identities",
+          "line": 48,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper4.thm4c_v11_nonidentifiability_and_prior_reversal",
+          "line": 115,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/Paper5_KKTEditing.lean",
+      "sha256": "a96b64c46d95d3cb837b7ad56bdcf5af4d5fc2a62fbe94b23e46f28d9fa85275",
+      "declarations": [
+        {
+          "name": "FormalProofs.Paper5.finSum_ite_eq",
+          "line": 16,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.matMul_id_right",
+          "line": 41,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.matMul_id_left",
+          "line": 72,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.matMul_zero_right",
+          "line": 85,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.matMul_zero_left",
+          "line": 91,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.matTrans_mul",
+          "line": 97,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.matMul_sub_left",
+          "line": 102,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.matMul_add_left",
+          "line": 107,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.thm5a_kkt_exact_global_optimality",
+          "line": 122,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.froSq_mul_rayleigh_bounds",
+          "line": 227,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.thm5b_kkt_spectral_sandwich",
+          "line": 249,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.thm5c_collateral_conservation_universal_bound",
+          "line": 316,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.thm5d_finite_anchor_nonidentifiability",
+          "line": 360,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.thm5e_welch_coherence_bound",
+          "line": 394,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.thm5f_strong_protection_beta_limit",
+          "line": 578,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.thm5g_v11_kkt_failure_counterexamples",
+          "line": 734,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.thm5h_v11_welch_vs_target_gram_decoupling",
+          "line": 753,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper5.thm5i_v11_softmax_quotient_shift_and_nullspace",
+          "line": 800,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/Paper6_AgentEvalLaws.lean",
+      "sha256": "605702b23d050ff06b3c28deace7b53b2a21445343f73d805fceb369eb07100c",
+      "declarations": [
+        {
+          "name": "FormalProofs.Paper6.thm6a_citation_only_insufficiency",
+          "line": 37,
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper6.thm6a_gated_commit_soundness_and_liveness",
+          "line": 73,
+          "axioms": []
+        },
+        {
+          "name": "FormalProofs.Paper6.thm6b_handoff_2x2_superadditive",
+          "line": 100,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper6.thm6c_deff_crossover_and_neyman_minimax",
+          "line": 138,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper6.thm6c_three_to_one_threshold",
+          "line": 192,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper6.thm6c_neyman_global_minimax",
+          "line": 199,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper6.thm6d_unit_slope_cv_inflation",
+          "line": 280,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper6.thm6e_algebraic_survival_bounds",
+          "line": 308,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper6.thm6e_harris_association_lower_bound",
+          "line": 375,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper6.thm6f_v11_asymmetric_handoff_and_convex_hull_falsification",
+          "line": 439,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper6.thm6g_v11_fpc_amplification_and_negative_assoc_survival",
+          "line": 469,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper6.thm6e_exponential_bifurcation_bound",
+          "line": 519,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/Paper7_ActiveForensics.lean",
+      "sha256": "c1d16385fa02725fa407a369cf9e9fa6ed9601fe63dad570644e951205c7a121",
+      "declarations": [
+        {
+          "name": "FormalProofs.Paper7.thm7a_conflict_graph_chromatic_law",
+          "line": 31,
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper7.thm7b_twoprobe_directed_intersection",
+          "line": 79,
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper7.sechSq_lt_four_exp_neg_two_abs",
+          "line": 176,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper7.thm7c_norm_imbalance_exponential_saturation",
+          "line": 209,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper7.thm7d_locked_subspace_probe_count",
+          "line": 268,
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper7.thm7e_v11_twoprobe_nonsufficiency_and_hypergraph_gap",
+          "line": 312,
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.Paper7.thm7f_v11_exact_rank_vs_noisy_sigma_min",
+          "line": 349,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/V12_4_CoT_And_FFN_Theory.lean",
+      "sha256": "0e06b29c4708c0ca3d5cfd2de53bfe120768b39253e0cab43381ac52fe8c6fe9",
+      "declarations": [
+        {
+          "name": "FormalProofs.V12_4.mul_div_mul_cancel_right",
+          "line": 17,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.mul_div_mul_cancel_left",
+          "line": 33,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.finSum_ite_eq",
+          "line": 40,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.finSum_split_at",
+          "line": 81,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.finSum_const_except",
+          "line": 92,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.dot_finSum_left",
+          "line": 98,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t1a_dpr_scale_invariant",
+          "line": 130,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t1_dpr_diff_identity",
+          "line": 155,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t1b_dpr_isotropic_max",
+          "line": 163,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t1c_dpr_strict_anti_monotone",
+          "line": 179,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t1d_dpr_collapse_envelope",
+          "line": 216,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t1e_three_regime_walk_displacement",
+          "line": 259,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t1f_alternating_loop_zero_displacement",
+          "line": 320,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t2a_router_margin_phase_collapse",
+          "line": 354,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t2b_router_uniform_no_collapse",
+          "line": 453,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t3a_two_factor_capacity_gap",
+          "line": 481,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.natFinProd_ge_two_pow",
+          "line": 505,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t3b_multi_factor_dag_strictly_beats_tree",
+          "line": 519,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t3c_orthogonal_superposition_readout",
+          "line": 574,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t3d_multi_parent_coupling_lower_bound",
+          "line": 607,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t4a_hourglass_mdl_phase_boundary",
+          "line": 640,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t4b_hourglass_wins_multilingual",
+          "line": 647,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t4c_hourglass_falsifiable_reversals",
+          "line": 672,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t4d_wave1_compression_witness",
+          "line": 687,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t5a_simplex_gram_idempotent_and_dpr",
+          "line": 711,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12_4.t5b_collinear_gram_dpr_one",
+          "line": 763,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "FormalProofs/V12_ConstructiveAndComplexity.lean",
+      "sha256": "dbc31725fb1b6868d23df8948a4b7656c107ffa13bae6cef27dbe22709d9dfab",
+      "declarations": [
+        {
+          "name": "FormalProofs.V12.thm_v12_p1_spectral_variance_and_kantorovich",
+          "line": 24,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_c09_uniform_participation_ratio",
+          "line": 130,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_p2_p7_spherical_lifting_and_scale_bound",
+          "line": 168,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_p3_exact_global_basin",
+          "line": 246,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_p4_manski_partial_id",
+          "line": 294,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_p5_fisher_centered_invariance",
+          "line": 320,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_p6_control_variate_risk_threshold",
+          "line": 367,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.finSum_ite_eq_self",
+          "line": 399,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_c01_c15_covariance_sum_identity",
+          "line": 425,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_c01_equal_var_amplification",
+          "line": 464,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_c03_c04_total_variance_and_mixture_kurtosis",
+          "line": 484,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_c12_jordan_block_transient_growth",
+          "line": 546,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_c16_rotation_crest_quant_crossover",
+          "line": 599,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.finSum_eq_zero_iff_nonneg",
+          "line": 655,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_p5_fisher_psd_and_constant_nullspace",
+          "line": 684,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_p1_rational_fourth_order_remainder",
+          "line": 730,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_q1_pr_rank1_recovery_lower_bound",
+          "line": 768,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_q2_native_lattice_pythagorean_tradeoff",
+          "line": 807,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_q3_weighted_routing_bit_flow_amgm",
+          "line": 852,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_3_dual_slot_orth_add_llna_invariance",
+          "line": 917,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_3_subspace_orthogonality_zero_interference",
+          "line": 996,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_3_pid_antiwindup_bounded_angle_and_dormancy",
+          "line": 1049,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_3_continuous_fisher_margin_rank_guard",
+          "line": 1112,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_3_equal_bpw_moe_bit_transfer_phase_law",
+          "line": 1181,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "FormalProofs.V12.thm_v12_3_wb_fsm_complexity_and_multistate_isolation",
+          "line": 1263,
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    }
+  ]
+}
