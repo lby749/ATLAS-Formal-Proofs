@@ -1,8 +1,10 @@
 # ATLAS formal proofs
 
-Lean 4 proofs for the mathematical results in *Transform Your Transformer* and its companion studies.
+Lean 4 verification for the numbered mathematical results in Transform Your Transformer and its companion studies. The index covers 32 numbered results across the bilingual editions, counted once per pair; 244 Lean declarations include supporting lemmas. Each entry links to its proof and states its assumptions and scope.
 
-[Theorem index](THEOREMS.md) · [Machine-readable crosswalk](theorems.tsv) · [Dependency audit](audit.json)
+使用 Lean 4 核验《Transform Your Transformer》及配套论文中的编号数学结论。双语每对计一次，共 32 处编号结果；244 条 Lean 声明包含辅助引理。逐条索引直达对应源码，并标明假设和核验范围。
+
+[GitHub Release / 版本发布页](https://github.com/lby749/ATLAS-Formal-Proofs/releases/tag/proofs-2026-12-14) · [Theorem index / 定理索引](THEOREMS.md) · [Machine-readable crosswalk](theorems.tsv) · [Dependency audit](audit.json)
 
 ## What was checked
 
